@@ -2,6 +2,13 @@
 
 Protect your system from destructive AI agent actions.
 
+> [!WARNING]
+> **Under active rebuild. Do not install the current version on a machine you rely on.**
+>
+> The current release (0.2.x) adds a hook to your `~/.bashrc` / `~/.zshrc` that can block **every** command in your terminal, and its file watcher can terminate AI agent processes (Claude Code, Cursor, VS Code extensions) across your whole system. A safer version is in progress.
+>
+> **If your terminal is already stuck:** open a clean shell with `bash --norc --noprofile` (or `zsh -f`), then delete everything between `# >>> agentfirewall >>>` and `# <<< agentfirewall <<<` in your `~/.bashrc` or `~/.zshrc`.
+
 When AI agents like Claude Code, Cursor, or Copilot run on your machine, they can delete files, overwrite code, or leak data. Agentwall blocks dangerous actions before they happen.
 
 ---

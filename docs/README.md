@@ -1,5 +1,9 @@
 # Agent Firewall — Technical Documentation
 
+> **⚠️ Under active rebuild. Do not install this version on a machine you rely on.**
+> Version 0.2.x adds a shell hook to `~/.bashrc` / `~/.zshrc` that can block every command in your terminal, and its file watcher can terminate AI agent processes system-wide. A safer version is in progress.
+> If your terminal is stuck: open `bash --norc --noprofile` (or `zsh -f`) and delete the block between `# >>> agentfirewall >>>` and `# <<< agentfirewall <<<` in your rc file.
+
 ## Overview
 
 `agentfirewall` is a filesystem-level security tool that protects your OS from destructive LLM agent tool calls. It works as a hidden `.agentfirewall/` directory (similar to `.git/`) placed at the root of any project, defining rules that govern what commands, file operations, and network connections an agent is allowed to perform.
